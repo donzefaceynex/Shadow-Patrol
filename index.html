@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shadow Patrol</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="game-wrap" aria-label="Shadow Patrol playable game">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div class="hud" aria-hidden="true">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Wave</span>
+          <strong id="wave">1</strong>
+        </div>
+        <div>
+          <span class="label">Shield</span>
+          <strong id="health">100</strong>
+        </div>
+        <div>
+          <span class="label">District</span>
+          <strong id="district">1/12</strong>
+        </div>
+        <div>
+          <span class="label">Time</span>
+          <strong id="time">120:00</strong>
+        </div>
+      </div>
+      <div class="notice" id="notice">
+        <h1>Shadow Patrol</h1>
+        <p>Two-hour campaign. Arrow keys or WASD to move. Space or tap to fire. P pauses.</p>
+        <button id="start" type="button">Start Patrol</button>
+      </div>
+      <div class="touch-pad" aria-label="Touch controls">
+        <button data-dir="up" type="button">Up</button>
+        <div>
+          <button data-dir="left" type="button">Left</button>
+          <button data-dir="down" type="button">Down</button>
+          <button data-dir="right" type="button">Right</button>
+        </div>
+        <button data-fire type="button">Fire</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
